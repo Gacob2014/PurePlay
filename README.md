@@ -161,5 +161,12 @@ powershell -NoProfile -File src\build.ps1 -OutDir out
 - `src\Native.cs`：Win32 / DWM 调用（系统圆角属性 `DWMWA_WINDOW_CORNER_PREFERENCE`、系统投影 `DwmExtendFrameIntoClientArea`）、格式目录、诊断日志
 - `src\Logic.cs`：播放顺序算法、时间格式化、设置持久化
 - `src\app.manifest`、`src\app.ico`：应用清单（2.0）与图标
+- `src\AssemblyInfo.cs`：程序集版本与版权信息（v2.0，Copyright © 2026 Gacob2014）
 - `assets\`：图标素材（白色播放三角的 PNG / ICO）
 - `screenshots\`：界面截图
+
+---
+
+## 版权与许可
+
+© 2026 **Gacob2014**. 保留所有权利（All rights reserved）。本仓库中的源代码、可执行文件、图标、文档与截图均为作者原创作品，未经书面许可不得复制、分发、修改或用于商业用途。详见 [LICENSE](LICENSE)。
