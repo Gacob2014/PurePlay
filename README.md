@@ -9,6 +9,15 @@ PurePlay 是一个**免安装、绿色便携**的 Windows 本地媒体播放器�
 - 可执行文件 `PurePlay.exe`（单文件绿色版，约 49.6 MB，解码引擎 libmpv 已内嵌，免安装）见 [Releases](../../releases/latest)。
 - 源码、图标与截图都在本仓库中。仓库不含原始 `libmpv-2.dll`（约 123 MB，超出 GitHub 单文件大小限制），从源码构建时请自备该文件并放到 `libs\mpv\` 下。
 
+## 捐助支持
+
+如果这些软件对你有帮助，欢迎自愿扫码打赏，请作者喝杯咖啡。打赏完全出于自愿，不影响软件的使用，也不改变本项目的许可条款。
+
+| 微信赞赏 | 支付宝 |
+| :---: | :---: |
+| <img src="assets/donate/wechat.png" width="240" alt="微信赞赏码"> | <img src="assets/donate/alipay.png" width="240" alt="支付宝收款码"> |
+| 微信扫一扫 | 支付宝扫一扫 |
+
 ## PurePlay 2.0 更新
 
 - **全新图标**：琥珀橙圆角方块中央的播放三角由黑色改为**白色**（标题栏、空状态与 exe 图标同步更新）。
